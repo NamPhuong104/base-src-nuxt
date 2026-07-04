@@ -1,3 +1,8 @@
+<script setup lang="ts">
+import { Toaster } from "~/shared/components/ui/sonner"
+import "vue-sonner/style.css"
+</script>
+
 <template>
   <div class="min-h-screen bg-white">
     <AppHeader />
@@ -7,5 +12,7 @@
     </main>
 
     <AppFooter />
+
+    <Toaster position="top-center" :closeButton="true" closeButtonPosition="top-right" :expand="false" theme="system" />
   </div>
 </template>

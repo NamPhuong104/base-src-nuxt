@@ -7,5 +7,6 @@ useAppMeta("Base Src Nuxt 4", "Starter tối giản theo feature-based architect
     <HomeHero />
     <HomeHighlights />
     <HomeNewsletter />
+    <HomeShadcnShowcase />
   </div>
 </template>

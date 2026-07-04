@@ -1,9 +1,11 @@
+import tailwindcss from "@tailwindcss/vite"
+
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
 
-  modules: ["@nuxtjs/tailwindcss", "shadcn-nuxt", "@pinia/nuxt", "@vee-validate/nuxt", "@vueuse/nuxt"],
+  modules: ["shadcn-nuxt", "@pinia/nuxt", "@vee-validate/nuxt", "@vueuse/nuxt", "@nuxt/image", "vue-sonner/nuxt"],
 
   css: ["~/assets/css/main.css"],
 
@@ -15,7 +17,8 @@ export default defineNuxtConfig({
     },
     {
       path: "~/shared/components/ui",
-      prefix: "Ui"
+      prefix: "",
+      pathPrefix: false
     },
     {
       path: "~/features",
@@ -37,7 +40,7 @@ export default defineNuxtConfig({
   // },
 
   shadcn: {
-    prefix: "Ui",
+    prefix: "",
     componentDir: "./app/shared/components/ui"
   },
 
@@ -47,6 +50,7 @@ export default defineNuxtConfig({
   },
 
   vite: {
+    plugins: [tailwindcss()],
     optimizeDeps: {
       include: ["zod", "@vee-validate/zod", "class-variance-authority", "clsx", "tailwind-merge", "reka-ui"]
     }

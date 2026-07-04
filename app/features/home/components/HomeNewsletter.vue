@@ -21,15 +21,15 @@ const onSubmit = handleSubmit((values) => {
     <AppSectionTitle title="Demo validate nhẹ" description="Một form cực nhỏ để cho thấy dự án đã có sẵn validate pattern." />
 
     <form class="flex flex-col gap-3 md:max-w-md" @submit="onSubmit">
-      <UiInput v-model="email" v-bind="emailAttrs" type="email" placeholder="Nhập email của bạn" />
+      <Input v-model="email" v-bind="emailAttrs" type="email" placeholder="Nhập email của bạn" />
 
       <p v-if="errors.email" class="text-sm text-red-500">
         {{ errors.email }}
       </p>
 
-      <UiButton type="submit" class="w-fit"> Gửi thử </UiButton>
+      <Button type="submit" class="w-fit"> Gửi thử </Button>
 
-      <p v-if="submitted" class="text-sm text-green-600">Submit thành công. Hiện tại chỉ là mock UI, chưa call API.</p>
+      <p v-if="submitted" class="text-sm text-green-600">Submit thành công. Hiện tại chỉ là mock , chưa call API.</p>
     </form>
   </section>
 </template>
